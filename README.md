@@ -1,3 +1,3 @@
-## Hi there 👋
+## Hi, I'm Julia!
 
-:P
+hello world 
