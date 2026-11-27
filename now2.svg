@@ -14,7 +14,7 @@
     <rect width="1200" height="210" fill="url(#scan)"/>
     <g font-family="Mono" xml:space="preserve" style="white-space:pre;font-variant-ligatures:none;font-feature-settings:&quot;calt&quot; 0,&quot;liga&quot; 0">
       <text x="44" y="54" font-size="21" fill="#d8ece8"><tspan fill="#1fd3b0">julia@endrigo</tspan>:<tspan fill="#ffbc19">~</tspan>$ ./now</text>
-      <text x="44" y="104" font-size="22" fill="#d8ece8"><tspan fill="#1fd3b0">&gt;</tspan> <tspan fill="#5d7f7a">currently working on</tspan><tspan x="374" fill="#ffbc19">brain</tspan></text><text x="44" y="144" font-size="22" fill="#d8ece8"><tspan fill="#1fd3b0">&gt;</tspan> <tspan fill="#5d7f7a">studying</tspan><tspan x="374" fill="#ffbc19">machine learning</tspan></text><text x="44" y="184" font-size="22" fill="#d8ece8"><tspan fill="#1fd3b0">&gt;</tspan> <tspan fill="#5d7f7a">reading</tspan><tspan x="374" fill="#ffbc19">blindsight</tspan><tspan class="cursor" fill="#ffbc19"> █</tspan></text>
+      <text x="44" y="104" font-size="22" fill="#d8ece8"><tspan fill="#1fd3b0">&gt;</tspan> <tspan fill="#5d7f7a">working on</tspan><tspan x="374" fill="#ffbc19">brain</tspan></text><text x="44" y="144" font-size="22" fill="#d8ece8"><tspan fill="#1fd3b0">&gt;</tspan> <tspan fill="#5d7f7a">studying</tspan><tspan x="374" fill="#ffbc19">machine learning</tspan></text><text x="44" y="184" font-size="22" fill="#d8ece8"><tspan fill="#1fd3b0">&gt;</tspan> <tspan fill="#5d7f7a">reading</tspan><tspan x="374" fill="#ffbc19">blindsight</tspan><tspan class="cursor" fill="#ffbc19"> █</tspan></text>
     </g>
   </g>
 </svg>
